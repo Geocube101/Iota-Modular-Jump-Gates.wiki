@@ -36,6 +36,7 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 * Drains the specified amount of power (in megawatts) from the specified block's power buffer
 * Returns the amount of power (in megawatts) remaining that could not be drained
 * Will fail if not a capacitor or drive
+* Parameters: power_to_drain
 
 ### IOTA.ModularJumpGatesMod.BlockBase.StoredChargeMW _(double - get)_
 * Gets the amount of power (in megawatts) currently stored in the specified block's power buffer
@@ -71,3 +72,172 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCenterOfMass _(Vector3D - get)_
 * Gets the averaged center of mass of all grids on this construct
+
+### IOTA.ModularJumpGatesMod.BlockBase.MarkConstructGatesForUpdate _(Action - get)_
+* Marks gates in this block's construct for rebuild
+* Construct will recalculate drive intersections, rebuild gates, and update gate colliders on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetConstructDirty _(Action - get)_
+* Marks this block's construct as dirty
+* Construct will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetConstructStaticness _(Action<bool> - get)_
+* Sets whether all grids on this block's construct should be static
+* Parameters: staticness
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructControllers _(Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>> - get)_
+* Gets all jump gate controllers attached to this construct
+* Parameters: controllers, filter
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructDrives _(Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>> - get)_
+* Gets all jump gate drives attached to this construct
+* Parameters: drives, filter
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetUnassociatedConstructDrives _(Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>> - get)_
+* Gets all jump gate drives attached to this construct that aren't bound to a jump gate
+* Parameters: drives, filter
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCapacitors _(Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>> - get)_
+* Gets all jump gate capacitors attached to this construct
+* Parameters: capacitors, filter
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructLaserAntennas _(Action<List<IMyLaserAntenna>, Func<IMyLaserAntenna, bool>> - get)_
+* Gets all jump gate laser antennas attached to this construct
+* Parameters: antennas, filter
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructRadioAntennas _(Action<List<IMyRadioAntenna>, Func<IMyRadioAntenna, bool>> - get)_
+* Gets all jump gate radio antennas attached to this construct
+* Parameters: antennas, filter
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructBeacons _(Action<List<IMyBeacon>, Func<IMyBeacon, bool>> - get)_
+* Gets all jump gate beacons attached to this construct
+* Parameters: beacons, filter
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructJumpGates _(Action<List<long>, Func<long, bool>> - get)_
+* Gets all jump gates attached to this construct
+* Parameters: jump_gate_ids, filter
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCubeGrids _(Action<List<IMyCubeGrid>, Func<IMyCubeGrid, bool>> - get)_
+* Gets all cube grids attached to this construct
+* Parameters: beacons, filter
+
+### IOTA.ModularJumpGatesMod.BlockBase.DoesConstructHaveGrid _(Func<IMyCubeGrid, bool> - get)_
+* Checks if the specified grid is a subgrid of this block's construct
+* Parameters: grid
+
+### IOTA.ModularJumpGatesMod.BlockBase.IsGridCommLinkedWithConstruct _(Func<IMyCubeGrid, bool, bool> - get)_
+* Checks if the specified grid is reachable from this block's construct using antennas
+* Parameters: grid, update_listing
+
+### IOTA.ModularJumpGatesMod.BlockBase.IsBeaconWithinConstructReverseBroadcastSphere _(Func<IMyBeacon, bool, bool> - get)_
+* Checks if the specified beacon can be seen from any antenna on this block's construct
+* Parameters: beacon, update_listing
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructControllerCount _(Func<Func<IMyUpgradeModule, bool>, int> - get)_
+* Returns the number of controllers on this block's construct matching the specified predicate or the number of all controllers if the predicate is null
+* Parameters: predicate
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructDriveCount _(Func<Func<IMyUpgradeModule, bool>, int> - get)_
+* Returns the number of drives on this block's construct matching the specified predicate or the number of all drives if the predicate is null
+* Parameters: predicate
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCapacitorCount _(Func<Func<IMyUpgradeModule, bool>, int> - get)_
+* Returns the number of capacitors on this block's construct matching the specified predicate or the number of all capacitors if the predicate is null
+* Parameters: predicate
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructLaserAntennaCount _(Func<Func<IMyLaserAntenna, bool>, int> - get)_
+* Returns the number of laser antennas on this block's construct matching the specified predicate or the number of all laser antennas if the predicate is null
+* Parameters: predicate
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructRadioAntennaCount _(Func<Func<IMyRadioAntenna, bool>, int> - get)_
+* Returns the number of radio antennas on this block's construct matching the specified predicate or the number of all radio antennas if the predicate is null
+* Parameters: predicate
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructBeaconCount _(Func<Func<IMyBeacon, bool>, int> - get)_
+* Returns the number of beacons on this block's construct matching the specified predicate or the number of all beacons if the predicate is null
+* Parameters: predicate
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCubeGridCount _(Func<Func<IMyCubeGrid, bool>, int> - get)_
+* Returns the number of grids attached to this block's construct matching the specified predicate or the number of all grids if the predicate is null
+* Parameters: predicate
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructJumpGateCount _(Func<Func<long, bool>, int> - get)_
+* Returns the number of gates on this block's construct matching the specified predicate or the number of all gates if the predicate is null
+* Parameters: predicate
+
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructBlockCount _(Func<Func<IMySlimBlock, bool>, int> - get)_
+* Returns the number of blocks attached this block's construct matching the specified predicate or the number of all blocks if the predicate is null
+* This includes armor blocks
+* Parameters: predicate
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
+
+### IOTA.ModularJumpGatesMod.BlockBase.SetDirty _(Action - get)_
+* Marks this block dirty
+* Block will be synced with clients on next tick
