@@ -250,7 +250,3 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 * The instant power available is the sum of the stored charges of all capacitors and all drives attached to the specified gate whether working or not
 * Unlike the previous method, this method ignores certain block specific settings (like whether a capacitor is set to recharge or discharge)
 * Parameters: gate_id
-
-# Jump Gate Capacitor Properties
-
-# Jump Gate Controller Properties
