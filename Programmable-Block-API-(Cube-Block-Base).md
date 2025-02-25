@@ -1,5 +1,5 @@
 **This mod provides a series of variables and methods for interacting with this mod's blocks, jump gates, and constructs.**<br />
-**All properties are for use on upgrade modules `IMyUpgradeModule` and will fail on any other block type**<br />
+**All properties listed here are for use on upgrade modules `IMyUpgradeModule` and will fail on any other block type**<br />
 **For an example program, see ""**
 
 # Cube Block Base Properties
