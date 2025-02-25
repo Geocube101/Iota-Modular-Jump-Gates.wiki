@@ -1,7 +1,5 @@
-# The Jump Gate Controller Options
-***
-The controller has many terminal options allowing for customization of the attached jump gate.
-This page lists all terminal options and their purpose.
+**The controller has many terminal options allowing for customization of the attached jump gate.
+This page lists all terminal options and their purpose.**
 
 ## Standard Controller Setup Controls
 ### "Active Jump Gate"
