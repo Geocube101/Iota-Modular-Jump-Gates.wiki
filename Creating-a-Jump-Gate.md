@@ -2,4 +2,7 @@
 ***
 Jump Gates are created when two or more jump gate drives intersect. To see where the drives are raycasting, enable the "Debug Mode" option
 on a jump gate controller.
-![Creating a jump gate](https://drive.google.com/file/d/1V1T9vMXUVQHa4MFM26bHUzrDy5TQ5RpE/view?usp=sharing)
+
+![Creating a jump gate](https://github.com/Geocube101/Image-Database/blob/ce98b53e079ce9a541497f98c9b2bd6593bd2f37/SpaceEngineers/IMJG/2025-02-25%2012-41-00.gif)
+
+Any number of drives can be merged into a single jump gate, and any construct can have any number of gates. The number of jump gates per construct can be limited via the configuration file.
