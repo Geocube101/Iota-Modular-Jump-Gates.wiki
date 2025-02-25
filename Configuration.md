@@ -200,10 +200,99 @@ _Can Be NaN/INF:_ False/False<br />
 _Range:_ (-INF,INF)
 
 ## MaxConcurrentJumps
-The maximum number of total jumps that are allowed at a time<br />
-Useful for servers trying to limit their CPU usage<br />
-Set to zero for infinite concurrent jumps
+The maximum number of total jumps that are allowed at a time.<br />
+Useful for servers trying to limit their CPU usage.<br />
+Set to 0 for infinite concurrent jumps.
 
-_Default:_ 50 if Server, 0 otherwise<br />
-_Can Be NaN/INF:_ False/False<br />
-_Range:_ [0,INF]
+_Default:_ 50 if server, 0 otherwise<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ [0,4294967295]
+
+# Construct Configuration
+***
+## RequireGridCommLink
+If true, gates can only see other gates connected via antennas or part of the same construct.
+
+_Default:_ true<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
+
+## MaxTotalGatesPerConstruct 
+The maximum number of jump gates a single construct can have.< br />
+Useful for servers trying to limit their CPU usage.<br />
+Set to 0 for infinite gates per construct.
+
+_Default:_ 3 if server, 0 otherwise<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ [0,4294967295]
+
+## MaxLargeGatesPerConstruct 
+The maximum number of large grid jump gates a single construct can have.< br />
+Useful for servers trying to limit their CPU usage.<br />
+Set to 0 for infinite gates per construct.
+
+_Default:_ 3 if server, 0 otherwise<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ [0,4294967295]
+
+## MaxSmallGatesPerConstruct 
+The maximum number of small grid jump gates a single construct can have.< br />
+Useful for servers trying to limit their CPU usage.<br />
+Set to 0 for infinite gates per construct.
+
+_Default:_ 3 if server, 0 otherwise<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ [0,4294967295]
+
+# General Configuration
+***
+## DebugLogVerbosity 
+Sets the verbosity level of debug information in the log file.
+
+_Default:_ 3<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ [0,5]
+
+## DrawSyncDistance 
+The maximum distance (in meters) in which clients will be shown debug draw and gate particles.
+
+_Default:_ 5000<br />
+_Can Be NaN/INF:_ False/True<br />
+_Range:_ [500,INF]
+
+## LenientJumps 
+If false, grids partially outside the jump space will be sheared.<br />
+When false, a warning will appear indicating if a grid is partially outside the jump space. At the conclusion of the charging animation, all marked blocks will be destroyed, the grid split, and the part within the jump space will be jumped.
+
+_Default:_ true<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
+
+## HighlightShearBlocks 
+If true, highlights blocks that will be sheared by the jump space.
+
+_Default:_ true<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
+
+## SafeJumps 
+If false, untethered jumps will have randomness applied to endpoint.<br />
+SEE: GeneralConfiguration/RandomOffsetPerKilometer
+
+_Default:_ false<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
+
+## ConcurrentGridUpdateThreads 
+The number of concurrent threads to use for construct updates<br />
+
+_Default:_ 3 if server, 1 otherwise<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ [0,255]
+
+## SyphonReactorPower 
+If true, allows jump gates to pull power directly from the reactor if instantaneous power is insufficient.
+
+_Default:_ true<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
