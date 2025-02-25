@@ -1,1 +1,1 @@
-# [=[ Iota's Modular Jump Gates Wiki ]=]
+# Iota's Modular Jump Gates Wiki
