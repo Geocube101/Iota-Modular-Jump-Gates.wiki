@@ -20,7 +20,7 @@ The various types of destinations are as follows:
 
 * _Jump Gates:_ These are other jump gates that can be reached. By default, a jump gate is reachable if the grid its on can be accessed via antennas, though this can be changed in config. If the size of two gates is different, the smaller of the two will be used when considering what entities are "inside" the gate's jump space.
 * _Beacons:_ These are any beacons visible to this construct's antennas. Unlike GPSs, beacons don't incur an untethered jump cost.
-* _GPS:_ Each player can select a GPS from their own list of GPS coordinates for use by the gate. GPS coordinates incur an extra cost, as there is not another gate or beacon to tether the endpoint. As such, the farther a GPS is from the gate, the higher the error in distance. See "GateRandomOffsetPerKilometer" and UntetheredJumpEnergyCost" in the config for more information.
+* _GPS:_ Each player can select a GPS from their own list of GPS coordinates for use by the gate. GPS coordinates incur an extra cost, as there is not another gate or beacon to tether the endpoint. As such, the farther a GPS is from the gate, the higher the error in distance. See "[GateRandomOffsetPerKilometer](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#gaterandomoffsetperkilometer)" and [UntetheredJumpEnergyCost](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#untetheredjumpenergycost)" in the config for more information.
 * _Server:_ This option is not currently enabled as there is no way to properly implement such functionality. See "" to petition for code allowing cross server communication.
 
 ### "Jump Gate Animation"
