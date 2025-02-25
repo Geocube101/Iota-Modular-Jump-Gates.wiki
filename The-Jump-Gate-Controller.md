@@ -3,6 +3,7 @@
 The controller has many terminal options allowing for customization of the attached jump gate.
 This page lists all terminal options and their purpose.
 
+## Standard Controller Setup Controls
 ### "Active Jump Gate"
 This is a list showing which gates on the construct are available and which gate is currently controlled by this controller.
 Each jump gate can have only one controller attached and each controller can only control one gate.
@@ -10,6 +11,8 @@ Each jump gate can have only one controller attached and each controller can onl
 ### "Jump Gate Name"
 This option specifies the name of the attached jump gate. Names do not have to be unique and while they can be left blank, its better to name gates for organization purposes later.
 
+
+## Standard Gate Controls
 ### "Destination Waypoints"
 This is a list of all destinations this gate can currently jump to. Destinations are grouped based on their type and at least one must be selected to activate the gate.
 _Destinations are filtered and will not show if they exceed the distance limits allowed by config_
@@ -26,6 +29,11 @@ This is a list of all loaded animations used when the jump gate is jumping. An a
 ### "Allow Inbound Jumps" and "Allow Outbound Jumps"
 Whether this gate should allow incoming or outgoing jumps respectively. A gate can be disabled by disabling both options.
 
+### "Allow Owned Faction", "Allow Friendly Faction", "Allow Neutral Faction", "Allow Enemy Faction", "Allow Unowned Faction"
+These options control what factions may jump to this gate. These filter based on faction relation not individual faction.
+
+
+## Entity Filter Controls
 ### "Allowed Entities"
 A list of all the entities currently within the jump space that may be jumped by this gate. Any entity not on this list cannot be jumped by this gate.
 
@@ -35,6 +43,8 @@ This filter specifies the minimum and maximum masses (in kilograms) an entity mu
 ### "Minimum Size:" and "Maximum Size:"
 This filter specifies the minimum and maximum grid size (in blocks) a construct must be to be considered for jump. Any entity outside this range will be blacklisted automatically by the jump gate.
 
+
+## Auto-Activation Controls
 ### "Enable Auto Activation"
 Whether this gate can automatically activate. Gates will auto-activate if their activation conditions are met and at least one entity is within the jump space. Alternatively, a gate will cancel its auto-activation if these conditions are not met.
 
@@ -47,9 +57,8 @@ This filter specifies the minimum and maximum power (in megawatts) the gate must
 ### "Activation Delay (s)"
 The time (in seconds) after the auto-activation conditions are met to activate the gate. The maximum possible wait time is 1 minute.
 
-### "Allow Owned Faction", "Allow Friendly Faction", "Allow Neutral Faction", "Allow Enemy Faction", "Allow Unowned Faction"
-These options control what factions may jump to this gate. These filter based on faction relation not individual faction.
 
+## Extra Jump Gate Controls
 ### "Jump Space Radius:"
 This specifies the radius of the jump space in meters. The jump space is automatically capped to be no further than the closest drive to the jump space c center.
 
@@ -62,6 +71,8 @@ This adds the selected color on top of the selected animation's color when playi
 ### "Override Jump Gate Normal Vector"
 Whether to override the jump gate's primary plane normal. This value controls how animations are oriented when the gate is active. By default, animations will point toward the endpoint. To see the normal and allow for proper placement, enable debug mode and look for the purple line drawn from the jump space. The three controls "X", "Y", and "Z", control the rotation of the normal vector in degrees.
 
+
+## Debug Controls
 ### "Debug Mode"
 Whether to enable the debug draw. This option is client only.
 Debug mode enables the debug draw lines for drive intersections, jump space ellipses, drive raycast lines, the jump node, the gate normal, and true endpoint markers. It also unlocks the remaining options in this section.
