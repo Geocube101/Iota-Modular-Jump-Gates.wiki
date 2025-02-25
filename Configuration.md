@@ -5,14 +5,14 @@ Most of the block specific options have an entry for both large and small grid v
 # Capacitor Configuration
 ***
 ## MaxCapacitorChargeMW
-The maximum possible charge this capacitor can hold in megawatts
+The maximum possible charge this capacitor can hold in megawatts.
 
 _Default:_ 1000 Large, 200 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [1,INF)
 
 ## MaxCapacitorChargeRateMW
-The maximum possible rate of charge of this capacitor in megawatts per second
+The maximum possible rate of charge of this capacitor in megawatts per second.
 
 _Default:_ 12.5 Large, 2.5 Small<br />
 _Can Be NaN/INF:_ False/False<br />
@@ -31,14 +31,14 @@ _Can Be NaN/INF:_ False/False<br />
 _Range:_ (0,INF)
 
 ## CapacitorChargeEfficiency
-The power transfer efficiency of capacitors when charging
+The power transfer efficiency of capacitors when charging.
 
 _Default:_ 0.95 Large, 0.8 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,1]
 
 ## CapacitorDischargeEfficiency
-The power transfer efficiency of capacitors when discharging
+The power transfer efficiency of capacitors when discharging.
 
 _Default:_ 0.75 Large, 0.5 Small<br />
 _Can Be NaN/INF:_ False/False<br />
@@ -47,28 +47,28 @@ _Range:_ [0,1]
 # Drive Configuration
 ***
 ## DriveRaycastDistance
-The maximum distance (in meters) a drive can raycast to check gate intersections
+The maximum distance (in meters) a drive can raycast to check gate intersections.
 
 _Default:_ 250 Large, 50 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0, INF)
 
 ## DriveRaycastWidth
-The maximum offset (in meters) in which rays are considered to be overlapping
+The maximum offset (in meters) in which drive raycast rays are considered to be overlapping.
 
 _Default:_ 2.5 Large, 0.5 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0, INF)
 
 ## MaxDriveChargeMW
-The maximum possible charge this drive can hold in megawatts
+The maximum possible charge this drive can hold in megawatts.
 
 _Default:_ 100 Large, 25 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [1,INF)
 
 ## MaxDriveChargeRateMW
-The maximum possible rate of charge of this drive in megawatts per second
+The maximum possible rate of charge of this drive in megawatts per second.
 
 _Default:_ 10 Large, 2 Small<br />
 _Can Be NaN/INF:_ False/False<br />
@@ -87,8 +87,123 @@ _Can Be NaN/INF:_ False/False<br />
 _Range:_ (0,INF)
 
 ## DriveInputWattageMW
-The base power draw of drives in megawatts
+The base power draw of drives in megawatts.
 
 _Default:_ 100 Large, 25 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ (0,INF)
+
+# Jump Gate Configuration
+***
+## MinimumJumpDistance
+The minimum distance (in meters) below which a destination cannot be jumped to by a gate.<br />
+Should not be larger than MaximumJumpDistance.
+
+_Default:_ 5000 Large, 2500 Small<br />
+_Can Be NaN/INF:_ False/True<br />
+_Range:_ [0,INF]
+
+## MaximumJumpDistance
+The maximum distance (in meters) above which a destination cannot be jumped to by a gate.<br />
+Should not be smaller than MinimumJumpDistance.
+
+_Default:_ +INF Large, +INF Small<br />
+_Can Be NaN/INF:_ False/True<br />
+_Range:_ [0,INF]
+
+## UntetheredJumpEnergyCost 
+The factor by which to multiply the calculated power usage for untethered jumps.<br />
+GPS coordinates are considered untethered.
+
+_Default:_ 1.05 Large, 1.10 Small<br />
+_Can Be NaN/INF:_ False/True<br />
+_Range:_ [0,INF]
+
+## GateDistanceScaleExponent
+The exponent directly responsible for calculating the ratio between distance and gate size.<br />
+This value is calculated using "MaxJumpGate50Distance" and setting it manually has no effect.<br />
+For calculating maximum distance given gate size: `DISTANCE = ((JUMP_GATE_SIZE ^ GATE_SCALE_EXPONENT) * 1000) + MINIMUM_JUMP_DISTANCE`<br />
+For calculating gate size given maximum distance: `JUMP_GATE_SIZE = CEIL(((DISTANCE - MINIMUM_JUMP_DISTANCE) / 1000) ^ (1 / GATE_SCALE_EXPONENT))`
+
+## MaxJumpGate50Distance 
+The maximum jump gate reachable distance (in kilometers) for a 50 drive jump gate<br />
+This is used as a baseline for calculating all other jump gates' values<br />
+This value is the "Max Reasonable Distance" for a jump gate with 50 drives.<br />
+A gate's reasonable distance is the maximum distance a jump gate can jump such that it's power factor doesn't exceed 1
+
+_Default:_ 100,000,000 Large, 20,000,000 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF)
+
+## GatePowerFactorExponent 
+The exponent 'b' used for power factor calculations: `(a * x - a) ^ b + 1`<br />
+Where:<br />
+* a = The gate's power falloff factor<br />
+* x = The gate's distance ratio<br />
+* b = This value (1 is linear)<br />
+Specifies how quickly the power factor changes given how close a large grid gate is to its reasonable distance<br />
+Should not be less than 1 (though it is possible, the math may get weird)
+
+_Default:_ 3 Large, 3 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF)
+
+## GatePowerFalloffFactor
+The value 'a' used for power factor calculations on jump gates: `(a * x - a) ^ b + 1`<br />
+Where:<br />
+* a = This value<br />
+* x = The gate's distance ratio<br />
+* b = The gate's power factor exponent (1 is linear)<br />
+Specifies the narrowness of the curve, higher values result in a narrower curve<br />
+Negative values flip power curve - closer distances cost more
+
+_Default:_ 1 Large, 1 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ (-INF,INF)
+
+## GateKilowattPerKilogram
+The power (in kilowatts) required gate to jump one kilogram of mass
+
+_Default:_ 0.1 Large, 0.25 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF)
+
+## GateRandomOffsetPerKilometer
+The maximum distance (in kilometers) per kilometer of travel an endpoint can be offset by if untethered<br />
+Example: Jumping 100 kilometers with this value at 0.01 means a random offset of 1 kilometer from the endpoint
+
+_Default:_ 0.01 Large, 0.05 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF)
+
+## GateKilometerOffsetPerUnitG
+The maximum distance (in kilometers) per unit of gravity 'g' an endpoint will be offset by if untethered<br />
+Example: Jumping to 5g gravity with this value at 1 will offset the destination 5 kilometers toward the gravity source if untethered
+
+_Default:_ 5 Large, 10 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ (-INF,INF)
+
+## IgnoreDockedGrids
+If false, grids docked to the jump gate inside it's jump space will have constraints (landing gear, connectors, etc...) destroyed during jump<br />
+If true, grids docked will be ignored
+
+_Default:_ false<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
+
+## ChargingDriveEffectorForceN 
+The force (in Newtons) applied to every drive in a jump gate away from the jump node when the gate is charging.
+
+_Default:_ 10000 Large, 5000 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ (-INF,INF)
+
+## MaxConcurrentJumps
+The maximum number of total jumps that are allowed at a time<br />
+Useful for servers trying to limit their CPU usage<br />
+Set to zero for infinite concurrent jumps
+
+_Default:_ 50 if Server, 0 otherwise<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF]
