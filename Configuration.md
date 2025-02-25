@@ -277,7 +277,7 @@ _Range:_ NA
 
 ## SafeJumps 
 If false, untethered jumps will have randomness applied to endpoint.<br />
-SEE: GeneralConfiguration/RandomOffsetPerKilometer
+SEE: [GeneralConfiguration/RandomOffsetPerKilometer](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#gaterandomoffsetperkilometer)
 
 _Default:_ false<br />
 _Can Be NaN/INF:_ NA<br />
