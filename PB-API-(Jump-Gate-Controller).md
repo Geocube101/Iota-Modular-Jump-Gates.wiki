@@ -128,18 +128,23 @@ Use outside of these will result in an error
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.GateNodeRadius _(`double` - get)_
 * Returns the attached jump gate's lateral jump space radius
+* This is equivalent to the X and Z components of the jump space ellipsoid
 
-### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
-* Returns this controller's attached jump gate or `-1` if no gate is attached
+### IOTA.ModularJumpGatesMod.JumpGateController.GateGridSize _(`MyCubeSize` - get)_
+* Returns the attached jump gate's cube grid size
 
-### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
-* Returns this controller's attached jump gate or `-1` if no gate is attached
+### IOTA.ModularJumpGatesMod.JumpGateController.GateEffectiveEllipse _(`KeyValuePair<MatrixD, Vector3D>` - get)_
+* Returns the attached jump gate's effective jump ellipsoid
+* This ellipsoid represents the bounds of the jump space used for determining if an entity can be jumped
+* This value differs from `GateJumpEllipse` only if the target is another jump gate with a differing ellipsoid size
+* The result in a key value pair containing the world matrix and radii of the ellipsoid
 
-### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
-* Returns this controller's attached jump gate or `-1` if no gate is attached
+### IOTA.ModularJumpGatesMod.JumpGateController.GateName _(`long` - get)_
+* Returns the name of the attached jump gate
 
-### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
-* Returns this controller's attached jump gate or `-1` if no gate is attached
+### IOTA.ModularJumpGatesMod.JumpGateController.GatePrintableName _(`long` - get)_
+* Returns the printable name of the attached jump gate
+* This value will never be null
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
 * Returns this controller's attached jump gate or `-1` if no gate is attached
