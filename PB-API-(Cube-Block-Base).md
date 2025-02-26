@@ -45,7 +45,7 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 ### IOTA.ModularJumpGatesMod.BlockBase.IsConstructDirty _(`bool` - get)_
 * Gets whether this block's construct is marked dirty
 * Dirty constructs will be sent to clients on next tick
-* Property cannot be set (use [`IOTA.ModularJumpGatesMod.BlockBase.SetConstructDirty`](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/PB-API-%28Cube-Block-Base%29/_edit#iotamodularjumpgatesmodblockbasesetconstructdirty-action---get)) to mark this construct dirty
+* Property cannot be set (use [`IOTA.ModularJumpGatesMod.BlockBase.SetConstructDirty`](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/PB-API-(Cube-Block-Base)#iotamodularjumpgatesmodblockbasesetconstructdirty-action---get)) to mark this construct dirty
 
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructMainGrid _(`IMyCubeGrid` - get)_
 * Gets the primary cube grid associated with this block's construct
