@@ -27,7 +27,7 @@ Use outside of these will result in an error
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.FailureDescriptionFor _(`Func<int, string>` - get)_
 * Returns the description behind why a jump gate's last jump failed
-* See "" to get the attached jump gate's failure code
+* See "[GateLastFailureReason](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/PB-API-(Jump-Gate-Controller)#iotamodularjumpgatesmodjumpgatecontrollergatelastfailurereason-keyvaluepairint-bool---get)" to get the attached jump gate's failure code
 * Parameters: `failure_code`
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.FailureSoundNameFor _(`Func<int, bool, string>` - get)_
