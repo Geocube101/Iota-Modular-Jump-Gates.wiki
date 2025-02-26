@@ -33,7 +33,7 @@ Use outside of these will result in an error
 ### IOTA.ModularJumpGatesMod.JumpGateController.FailureSoundNameFor _(`Func<int, bool, string>` - get)_
 * Returns the sound name behind why a jump gate's last jump failed
 * This sound name can be directly used in `IMySoundBlock` blocks
-* See "" to get the attached jump gate's failure code
+* See "[GateLastFailureReason](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/PB-API-(Jump-Gate-Controller)#iotamodularjumpgatesmodjumpgatecontrollergatelastfailurereason-keyvaluepairint-bool---get)" to get the attached jump gate's failure code
 * Parameters: `failure_code`, `is_init_phase`
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.GateMarkedForClose _(`bool` - get)_
