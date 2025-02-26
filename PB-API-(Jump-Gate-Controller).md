@@ -47,7 +47,7 @@ Use outside of these will result in an error
 ### IOTA.ModularJumpGatesMod.JumpGateController.GateDirty _(`bool` - get)_
 * Checks if the attached jump gate is marked dirty
 * Dirty gates will be synced to clients on next tick
-* Property cannot be set (use ) to mark this gate dirty
+* Property cannot be set (use [SetDirty](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/PB-API-(Jump-Gate-Controller)#iotamodularjumpgatesmodjumpgatecontrollergatesetdirty-action---get)) to mark this gate dirty
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.GateStatus _(`int` - get)_
 * Returns the attached jump gate's status code
@@ -93,7 +93,7 @@ Use outside of these will result in an error
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.GateConfiguration _(`Dictionary<string, object>` - get)_
 * Returns the specified attached jump gate's local configuration variables
-* See Configuration
+* See [Configuration](https://github.com/Geocube101/Iota-Modular-Jump-Gates/blob/master/Iota%20Modular%20Jump%20Gates/Configuration.cs)
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.GateJumpEllipse _(`KeyValuePair<MatrixD, Vector3D>` - get)_
 * Returns the attached jump gate's jump ellipsoid
