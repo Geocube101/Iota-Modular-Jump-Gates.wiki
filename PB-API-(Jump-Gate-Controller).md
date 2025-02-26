@@ -92,8 +92,8 @@ Use outside of these will result in an error
 * These values will be `null` and `-1` respectively if no gate is jumping to this one
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.GateConfiguration _(`Dictionary<string, object>` - get)_
-*Gets the specified Gets the specified block's local configuration variables
-Will fail if not a capacitor or drive
+* Gets the specified attached jump gate's local configuration variables
+* See Configuration
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
 * Returns this controller's attached jump gate or `-1` if no gate is attached
