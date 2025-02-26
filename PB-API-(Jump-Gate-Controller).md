@@ -24,3 +24,115 @@ Use outside of these will result in an error
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
 * Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.FailureDescriptionFor _(`Func<int, string>` - get)_
+* Gets the description behind why a jump gate's last jump failed
+* See "" to get the attached jump gate's failure code
+* Parameters: `failure_code`
+
+### IOTA.ModularJumpGatesMod.JumpGateController.FailureSoundNameFor _(`Func<int, bool, string>` - get)_
+* Gets the sound name behind why a jump gate's last jump failed
+* This sound name can be directly used in `IMySoundBlock` blocks
+* See "" to get the attached jump gate's failure code
+* Parameters: `failure_code`, `is_init_phase`
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateMarkedForClose _(`bool` - get)_
+* Checks if the attached jump gate is marked for close
+* Gates marked for close may be closed on next tick
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateClosed _(`bool` - get)_
+* Checks if the attached jump gate is closed
+* A closed gate should not be used
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateDirty _(`bool` - get)_
+* Checks if the attached jump gate is marked dirty
+* Dirty gates will be synced to clients on next tick
+* Property cannot be set (use ) to mark this gate dirty
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateStatus _(`int` - get)_
+* Gets the attached jump gate's status code
+* See "[JumpGateLogic](https://github.com/Geocube101/Iota-Modular-Jump-Gates/blob/master/Iota%20Modular%20Jump%20Gates/JumpGateLogic.cs)" for available status codes
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GatePhase _(`int` - get)_
+* Gets the attached jump gate's phase code
+* See "[JumpGateLogic](https://github.com/Geocube101/Iota-Modular-Jump-Gates/blob/master/Iota%20Modular%20Jump%20Gates/JumpGateLogic.cs)" for available phase codes
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateLastFailureReason _(`KeyValuePair<int, bool>` - get)_
+* Gets the attached jump gate's last failure reason
+* The result is a key value pair containing the failure code and whether the failure was during "init" phase
+* See "[JumpGateLogic](https://github.com/Geocube101/Iota-Modular-Jump-Gates/blob/master/Iota%20Modular%20Jump%20Gates/JumpGateLogic.cs)" for available failure codes
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateLocalJumpNode _(`Vector3D` - get)_
+* Gets the attached jump gate's construct local jump node
+* The jump node constitutes the center of the gate's jump space
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateWorldJumpNode _(`Vector3D` - get)_
+* Gets the attached jump gate's world jump node
+* The jump node constitutes the center of the gate's jump space
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateTrueEndpoint _(`Vector3D?` - get)_
+* Gets the attached jump gate's true targeted endpoint
+* This endpoint is the undistorted value not modified by gravity and untethered randomness
+* This value is null if the gate is not jumping
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateNodeVelocity _(`Vector3D` - get)_
+* Gets a vector representing the calculated velocity of the attached jump gate's jump node
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GatePrimaryPlane _(`PlaneD?` - get)_
+* Gets the primary plane of the attached jump gate
+* This value is null if the attached gate has no primary plane (usually this means the gate may be invalid or has not been ticked)
+* The primary plane is used to calculate the gate's world matrix with the plane's normal being the world matrix "up"
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateConstructMatrix _(`MatrixD` - get)_
+* Gets the world matrix of the attached jump gate's construct
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateSenderGate _(`KeyValuePair<IMyCubeGrid, long>` - get)_
+* Gets the gate currently jumping to this block's attached jump gate
+* The result is a key value pair containing the inbound gate's cube grid and gate ID
+* These values will be `null` and `-1` respectively if no gate is jumping to this one
+
+### IOTA.ModularJumpGatesMod.JumpGateController.GateConfiguration _(`Dictionary<string, object>` - get)_
+*Gets the specified Gets the specified block's local configuration variables
+Will fail if not a capacitor or drive
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
+
+### IOTA.ModularJumpGatesMod.JumpGateController.AttachedJumpGate _(`long` - get)_
+* Returns this controller's attached jump gate or `-1` if no gate is attached
