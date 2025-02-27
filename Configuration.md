@@ -18,18 +18,6 @@ _Default:_ 12.5 Large, 2.5 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,INF)
 
-## CapacitorChargeRateFalloff
-The rate at which a capacitor's charge rate drops.<br />
-This value controls the exponent "A" to the following equation: `R = (1 - C) ^ (1 / A)`<br />
-Where:<br />
-* R = The momentary rate of charge<br />
-* C = The capacitor's charge percentage<br />
-* A = How quickly this curve falls off (1 is linear)
-
-_Default:_ 2.5 Large, 2.5 Small<br />
-_Can Be NaN/INF:_ False/False<br />
-_Range:_ (0,INF)
-
 ## CapacitorChargeEfficiency
 The power transfer efficiency of capacitors when charging.
 
@@ -74,24 +62,19 @@ _Default:_ 10 Large, 2 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,INF)
 
-## DriveChargeRateFalloff
-The rate at which a drive's charge rate drops.<br />
-This value controls the exponent "A" to the following equation: `R = (1 - C) ^ (1 / A)`<br />
-Where:<br />
-* R = The momentary rate of charge<br />
-* C = The drive's charge percentage<br />
-* A = How quickly this curve falls off (1 is linear)
-
-_Default:_ 2.5 Large, 2.5 Small<br />
-_Can Be NaN/INF:_ False/False<br />
-_Range:_ (0,INF)
-
 ## DriveInputWattageMW
 The base power draw of drives in megawatts.
 
 _Default:_ 100 Large, 25 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ (0,INF)
+
+## DriveChargeEfficiency
+The power transfer efficiency of drives when charging.
+
+_Default:_ 0.99 Large, 0.95 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,1]
 
 # Jump Gate Configuration
 ***
