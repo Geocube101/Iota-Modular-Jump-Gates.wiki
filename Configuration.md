@@ -191,6 +191,13 @@ _Default:_ 50 if server, 0 otherwise<br />
 _Can Be NaN/INF:_ NA<br />
 _Range:_ [0,4294967295]
 
+## ConfineUntetheredSpread
+Whether ships jumping to an untethered destination have randomness applied to each ship or once per the entire fleet.
+
+_Default:_ false<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
+
 # Construct Configuration
 ***
 ## RequireGridCommLink
