@@ -96,7 +96,7 @@ _Range:_ [0,INF]
 
 ## UntetheredJumpEnergyCost 
 The factor by which to multiply the calculated power usage for untethered jumps.<br />
-GPS coordinates are considered untethered.
+GPS coordinates and beacons are considered untethered.
 
 _Default:_ 1.05 Large, 1.10 Small<br />
 _Can Be NaN/INF:_ False/True<br />
