@@ -13,5 +13,5 @@ The various possible colors and their meanings are below:
 
 * Red - Drive is disabled. This can be do to a lack of power or begin turned off.
 * Yellow - The drive is enabled but is not part of a jump gate.
-* Flashing Green - The drive is enabled and part of a jump gate, but the jump gate has no attached jump gate controller
-* Solid Green - The drive is enabled and part of a controlled jump gate
+* Flashing Green - The drive is enabled and part of a jump gate, but the jump gate has no attached jump gate controller.
+* Solid Green - The drive is enabled and part of a controlled jump gate.
