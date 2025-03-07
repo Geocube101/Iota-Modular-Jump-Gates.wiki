@@ -11,6 +11,10 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 * Dirty blocks will be sent to clients on next tick
 * Property cannot be set (use IOTA.ModularJumpGatesMod.BlockBase.SetDirty) to mark this block dirty
 
+### IOTA.ModularJumpGatesMod.BlockBase.FullyInitialized _(`bool` - get)_
+* Gets whether this mod's session and constructs are fully initialized
+* This is true after all initial constructs have been ticked at least once
+
 ### IOTA.ModularJumpGatesMod.BlockBase.IsMarkedForClose _(`bool` - get)_
 * Gets whether this block is marked for close
 * Block will most likely be closed on next tick
