@@ -22,3 +22,7 @@ The markers and their meanings:
 * **Cyan Boxes:** Marks the intersection of two drive rays. For performance, only the first 250 will be shown.
 * **Red/Green/Blue Pivot Marker:** Shows the gate's jump space absolute orientation. This value is independent of the gate's selected endpoint.
 * **Magenta/Yellow/Cyan Pivot Marker:** Shows the gate's jump space endpoint aligned orientation. This value is dependent on the gate's selected endpoint.
+
+***
+
+Another bright magenta line will appear when the gate is jumping. This line marks where the gate is jumping to.
