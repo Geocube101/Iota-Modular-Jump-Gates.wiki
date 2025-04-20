@@ -77,6 +77,9 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCenterOfMass _(`Vector3D` - get)_
 * Gets the averaged center of mass of all grids on this construct
 
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructFullyInitialized_(`bool` - get)_
+* Gets whether this construct has completed it's initial tick
+
 ### IOTA.ModularJumpGatesMod.BlockBase.MarkConstructGatesForUpdate _(`Action` - get)_
 * Marks gates in this block's construct for rebuild
 * Construct will recalculate drive intersections, rebuild gates, and update gate colliders on next tick
