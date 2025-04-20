@@ -10,6 +10,8 @@ The markers and their meanings:
 * **White Box:** The bounding box of the gate's jump space ellipsoid.
 * **Red Ellipsoid:** The shearing ellipse used to destroy partially contained grids. This will not display if [LenientJumps](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#highlightshearblocks) is true.
 * **Green Ellipsoid:** The gate's jump space ellipsoid. Constructs within this ellipsoid will be jumped. This will be colored red if no controller is attached to this gate.
+* **White Sphere:** (Not seen here) The collision sphere where entities may be considered for jump
+* **Cyan Sphere:** (Not seen here) The broadcast sphere inside which all players see the gate countdown and warning messages
 * **Yellow Lines:** The rays cast from each jump gate drive used to calculate intersections.
 * **Purple Line:** The normal vector used for aligning gate animations. This will not be shown if the gate's controller has the [vector normal override](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Jump-Gate-Controller-Terminal-Options#override-jump-gate-normal-vector) disabled.
 
