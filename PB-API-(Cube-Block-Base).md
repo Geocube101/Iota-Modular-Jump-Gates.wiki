@@ -92,39 +92,35 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 * Sets whether all grids on this block's construct should be static
 * Parameters: staticness
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructControllers _(`Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructControllers _(`Func<IEnumerable<IMyUpgradeModule>>` - get)_
 * Gets all jump gate controllers attached to this construct
-* Parameters: `controllers`, `filter`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructDrives _(`Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructDrives _(`Func<IEnumerable<IMyUpgradeModule>>` - get)_
 * Gets all jump gate drives attached to this construct
-* Parameters: `drives`, `filter`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetUnassociatedConstructDrives _(`Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.GetUnassociatedConstructDrives _(`Func<IEnumerable<IMyUpgradeModule>>` - get)_
 * Gets all jump gate drives attached to this construct that aren't bound to a jump gate
-* Parameters: `drives`, `filter`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCapacitors _(`Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCapacitors _(`Func<IEnumerable<IMyUpgradeModule>>` - get)_
 * Gets all jump gate capacitors attached to this construct
-* Parameters: `capacitors`, `filter`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructLaserAntennas _(`Action<List<IMyLaserAntenna>, Func<IMyLaserAntenna, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructLaserAntennas _(`Func<IEnumerable<IMyLaserAntenna>>` - get)_
 * Gets all jump gate laser antennas attached to this construct
 * Parameters: `antennas`, `filter`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructRadioAntennas _(`Action<List<IMyRadioAntenna>, Func<IMyRadioAntenna, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructRadioAntennas _(`Func<IEnumerable<IMyRadioAntenna>>` - get)_
 * Gets all jump gate radio antennas attached to this construct
 * Parameters: `antennas`, `filter`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructBeacons _(`Action<List<IMyBeacon>, Func<IMyBeacon, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructBeacons _(`Func<IEnumerable<IMyBeacon>>` - get)_
 * Gets all jump gate beacons attached to this construct
 * Parameters: `beacons`, `filter`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructJumpGates _(`Action<List<long>, Func<long, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructJumpGates _(`Func<IEnumerable<long>>` - get)_
 * Gets all jump gates attached to this construct
 * Parameters: `jump_gate_ids`, `filter`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCubeGrids _(`Action<List<IMyCubeGrid>, Func<IMyCubeGrid, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCubeGrids _(`Func<IEnumerable<IMyCubeGrid>>` - get)_
 * Gets all cube grids attached to this construct
 * Parameters: `beacons`, `filter`
 
