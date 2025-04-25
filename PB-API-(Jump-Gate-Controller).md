@@ -156,13 +156,11 @@ Use outside of these will result in an error
 ### IOTA.ModularJumpGatesMod.JumpGateController.GateCancelJump _(`Action` - get)_
 * Cancels an outbound jump on the attached jump gate
 
-### IOTA.ModularJumpGatesMod.JumpGateController.GetGateDrives _(`Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.JumpGateController.GetGateDrives _(`Func<IEnumerable<IMyUpgradeModule>>` - get)_
 * Gets all drives attached to this block's attached jump gate
-* Parameters: `drives`, `filter`
 
-### IOTA.ModularJumpGatesMod.JumpGateController.GetWorkingGateDrives _(`Action<List<IMyUpgradeModule>, Func<IMyUpgradeModule, bool>>` - get)_
+### IOTA.ModularJumpGatesMod.JumpGateController.GetWorkingGateDrives _(`Func<IEnumerable<IMyUpgradeModule>>` - get)_
 * Gets all working drives attached to this block's attached jump gate
-* Parameters: `drives`, `filter`
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.GetGateJumpSpaceEntities _(`Action<Dictionary<IMyEntity, float>, bool>` - get)_
 * Gets all entities within the attached jump gate's jump space
