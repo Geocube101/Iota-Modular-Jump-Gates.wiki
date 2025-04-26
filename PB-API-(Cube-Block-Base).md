@@ -128,13 +128,13 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 * Checks if the specified grid is a subgrid of this block's construct
 * Parameters: `grid`
 
-### IOTA.ModularJumpGatesMod.BlockBase.IsGridCommLinkedWithConstruct _(`Func<IMyCubeGrid, bool, bool>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.IsGridCommLinkedWithConstruct _(`Func<IMyCubeGrid, bool>` - get)_
 * Checks if the specified grid is reachable from this block's construct using antennas
-* Parameters: `grid`, `update_listing`
+* Parameters: `grid`
 
-### IOTA.ModularJumpGatesMod.BlockBase.IsBeaconWithinConstructReverseBroadcastSphere _(`Func<IMyBeacon, bool, bool>` - get)_
+### IOTA.ModularJumpGatesMod.BlockBase.IsBeaconWithinConstructReverseBroadcastSphere _(`Func<IMyBeacon, bool>` - get)_
 * Checks if the specified beacon can be seen from any antenna on this block's construct
-* Parameters: `beacon`, `update_listing`
+* Parameters: `beacon`
 
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructControllerCount _(`Func<Func<IMyUpgradeModule, bool>, int>` - get)_
 * Returns the number of controllers on this block's construct matching the specified predicate or the number of all controllers if the predicate is null
