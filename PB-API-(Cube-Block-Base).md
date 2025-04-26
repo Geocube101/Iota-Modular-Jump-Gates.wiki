@@ -136,43 +136,6 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 * Checks if the specified beacon can be seen from any antenna on this block's construct
 * Parameters: `beacon`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructControllerCount _(`Func<Func<IMyUpgradeModule, bool>, int>` - get)_
-* Returns the number of controllers on this block's construct matching the specified predicate or the number of all controllers if the predicate is null
-* Parameters: `predicate`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructDriveCount _(`Func<Func<IMyUpgradeModule, bool>, int>` - get)_
-* Returns the number of drives on this block's construct matching the specified predicate or the number of all drives if the predicate is null
-* Parameters: `predicate`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCapacitorCount _(`Func<Func<IMyUpgradeModule, bool>, int>` - get)_
-* Returns the number of capacitors on this block's construct matching the specified predicate or the number of all capacitors if the predicate is null
-* Parameters: `predicate`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructLaserAntennaCount _(`Func<Func<IMyLaserAntenna, bool>, int>` - get)_
-* Returns the number of laser antennas on this block's construct matching the specified predicate or the number of all laser antennas if the predicate is null
-* Parameters: `predicate`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructRadioAntennaCount _(`Func<Func<IMyRadioAntenna, bool>, int>` - get)_
-* Returns the number of radio antennas on this block's construct matching the specified predicate or the number of all radio antennas if the predicate is null
-* Parameters: `predicate`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructBeaconCount _(`Func<Func<IMyBeacon, bool>, int>` - get)_
-* Returns the number of beacons on this block's construct matching the specified predicate or the number of all beacons if the predicate is null
-* Parameters: `predicate`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCubeGridCount _(`Func<Func<IMyCubeGrid, bool>, int>` - get)_
-* Returns the number of grids attached to this block's construct matching the specified predicate or the number of all grids if the predicate is null
-* Parameters: `predicate`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructJumpGateCount _(`Func<Func<long, bool>, int>` - get)_
-* Returns the number of gates on this block's construct matching the specified predicate or the number of all gates if the predicate is null
-* Parameters: `predicate`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructBlockCount _(`Func<Func<IMySlimBlock, bool>, int>` - get)_
-* Returns the number of blocks attached this block's construct matching the specified predicate or the number of all blocks if the predicate is null
-* This includes armor blocks
-* Parameters: `predicate`
-
 ### IOTA.ModularJumpGatesMod.BlockBase.SyphonConstructCapacitorPower _(`Func<double, double>` - get)_
 * Syphons power from capacitors attached to this block's construct
 * Returns the remaining power (in megawatts) after syphon
@@ -182,61 +145,29 @@ _Notice: Most of these properties, while available on all upgrade modules, will 
 * Gets an attached laser antenna by ID
 * Parameters: `block_id`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructFirstLaserAntenna _(`Func<Func<IMyLaserAntenna, bool>, IMyLaserAntenna>` - get)_
-* Gets the first attached laser antenna to match the specified predicate or the attached first laser antenna if predicate is null
-* Parameters: `predicate`
-
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructRadioAntenna _(`Func<long, IMyRadioAntenna>` - get)_
 * Gets an attached radio antenna by ID
 * Parameters: `block_id`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructFirstRadioAntenna _(`Func<Func<IMyRadioAntenna, bool>, IMyRadioAntenna>` - get)_
-* Gets the first attached radio antenna to match the specified predicate or the first attached radio antenna if predicate is null
-* Parameters: `predicate`
 
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructBeacon _(`Func<long, IMyBeacon>` - get)_
 * Gets an attached beaconna by ID
 * Parameters: `block_id`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructFirstBeacon _(`Func<Func<IMyBeacon, bool>, IMyBeacon>` - get)_
-* Gets the first attached beacon to match the specified predicate or the first attached beacon if predicate is null
-* Parameters: `predicate`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructFirstJumpGate _(`Func<Func<long, bool>, long>` - get)_
-* Gets the first attached jump gate ID to match the specified predicate or the first attached jump gate ID if predicate is null
-* Parameters: `predicate`
-
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCapacitor _(`Func<long, IMyUpgradeModule>` - get)_
 * Gets an attached capacitor by ID
 * Parameters: `block_id`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructFirstCapacitor _(`Func<Func<IMyUpgradeModule, bool>, IMyUpgradeModule>` - get)_
-* Gets the first attached capacitor to match the specified predicate or the first attached capacitor if predicate is null
-* Parameters: `predicate`
 
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructDrive _(`Func<long, IMyUpgradeModule>` - get)_
 * Gets an attached jump gate drive by ID
 * Parameters: `block_id`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructFirstDrive _(`Func<Func<IMyUpgradeModule, bool>, IMyUpgradeModule>` - get)_
-* Gets the first attached jump gate drive to match the specified predicate or the first attached jump gate drive if predicate is null
-* Parameters: `predicate`
-
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructController _(`Func<long, IMyUpgradeModule>` - get)_
 * Gets an attached jump gate controller by ID
 * Parameters: `block_id`
 
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructFirstController _(`Func<Func<IMyUpgradeModule, bool>, IMyUpgradeModule>` - get)_
-* Gets the first attached jump gate controller to match the specified predicate or the first attached jump gate controller if predicate is null
-* Parameters: `predicate`
-
 ### IOTA.ModularJumpGatesMod.BlockBase.GetConstructCubeGrid _(`Func<long, IMyCubeGrid>` - get)_
 * Gets an attached grid by ID
 * Parameters: `grid_id`
-
-### IOTA.ModularJumpGatesMod.BlockBase.GetConstructFirstCubeGrid _(`Func<Func<IMyCubeGrid, bool>, IMyCubeGrid>` - get)_
-* Gets the first attached grid to match the specified predicate or the first attached grid if predicate is null
-* Parameters: `predicate`
 
 ### IOTA.ModularJumpGatesMod.BlockBase.CalculateConstructGateTotalAvailableInstantPower _(`Func<long, double>` - get)_
 * Calculates the total instant power (in megawatts) available for the specified jump gate
