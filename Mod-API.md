@@ -46,3 +46,12 @@ The Mod API exposes two modder only features: `JumpToVoid` and `JumpFromVoid`
 These methods allow deleting objects using jump gates (`JumpToVoid`) and spawning prefabs from jump gates (`JumpFromVoid`)
 
 See: [MyAPIJumpGate](https://github.com/Geocube101/Iota-Modular-Jump-Gates/blob/master/Iota%20Modular%20Jump%20Gates/API/ModAPI/MyAPIJumpGate.cs) for more information on the Jump Gate API
+
+### Closed and Suspended Objects / NullWrappers
+The various constructs, gates, and blocks this API exposes may be closed or in the case of multiplayer client, suspended.
+
+It is imperative that you make sure the status of a block before attempting certain actions on it. This mainly applies to suspended objects as they check their closed status implicitly anyway.
+
+Suspended objects are objects that the server has open but are outside the client's simulation distance. These objects are simply data holders holding data for a null object. For jump gate controllers, drives, and capacitors, they will be suspended if `IsNullWrapper` returns true. For jump gates and constructs, call `IsSuspended` to check its status.
+
+Data can still be retrieved from a suspended object but be careful as certain operations may cause a `NullReferenceException` though this should be mostly resolved.
