@@ -2,6 +2,7 @@ This mod has a modding API for accessing the various jump gate functions and var
 
 # Installing the Mod API
 The mod API can be found here: "https://github.com/Geocube101/Iota-Modular-Jump-Gates/tree/8b37afba497987bfe09c5a11b3014bcfa13f33d9/Iota%20Modular%20Jump%20Gates/API/ModAPI"
+
 This contains all the wrapper code and classes to access the API. Simply copy the entire folder into your mod
 or project folder.
 
@@ -9,13 +10,17 @@ or project folder.
 
 ## The Mod API Session
 The session is the class through which all other classes, functions, and variables may be accessed. To connect the session,
-call `MyAPISession.Init(IMyModContext)`. This will connect to this mod and return a wrapper for this mod's session component.
+call `MyAPISession.Init(IMyModContext)`
+
+This will connect to this mod and return a wrapper for this mod's session component.
 The wrapper may be accessed through the static `MyAPISession.Instance` property
 
 ## Extra Notes
 
 ### Controller Block Settings
-The jump gate controller exposes a method to get the controller's block settings. These settings can be modified normally, however,
+The jump gate controller exposes a method to get the controller's block settings.
+
+These settings can be modified normally, however,
 the individual setting values will not update automatically and must be written back to the controller by setting the controller's block
 settings property.
 ```cs
@@ -32,5 +37,7 @@ controller.BlockSettings = settings;
 
 ### Void Jumping
 The Mod API exposes two modder only features: `JumpToVoid` and `JumpFromVoid`
+
 These methods allow deleting objects using jump gates (`JumpToVoid`) and spawning prefabs from jump gates (`JumpFromVoid`)
+
 See: [MyAPIJumpGate](https://github.com/Geocube101/Iota-Modular-Jump-Gates/blob/master/Iota%20Modular%20Jump%20Gates/API/ModAPI/MyAPIJumpGate.cs) for more information on the Jump Gate API
