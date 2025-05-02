@@ -40,6 +40,7 @@ settings.AutoActivationDelay(10);
 controller.BlockSettings = settings;
 ```
 
+***
 ### Void Jumping
 The Mod API exposes two modder only features: `JumpToVoid` and `JumpFromVoid`
 
@@ -47,6 +48,7 @@ These methods allow deleting objects using jump gates (`JumpToVoid`) and spawnin
 
 See: [MyAPIJumpGate](https://github.com/Geocube101/Iota-Modular-Jump-Gates/blob/master/Iota%20Modular%20Jump%20Gates/API/ModAPI/MyAPIJumpGate.cs) for more information on the Jump Gate API
 
+***
 ### Closed and Suspended Objects / NullWrappers
 The various constructs, gates, and blocks this API exposes may be closed or in the case of multiplayer client, suspended.
 
