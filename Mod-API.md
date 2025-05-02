@@ -15,6 +15,11 @@ call `MyAPISession.Init(IMyModContext)`
 This will connect to this mod and return a wrapper for this mod's session component.
 The wrapper may be accessed through the static `MyAPISession.Instance` property
 
+## Mod API Updates
+The Mod API has a system in-place to validate the used version of the API matches or is supported by this mod.
+
+Check the log for information on whether the mod API in your mod needs to be updated along with whether your mod has successfully connected to the API.
+
 ## Extra Notes
 
 ### Controller Block Settings
