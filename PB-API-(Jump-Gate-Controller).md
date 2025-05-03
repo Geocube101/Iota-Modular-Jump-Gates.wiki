@@ -162,11 +162,11 @@ Use outside of these will result in an error
 ### IOTA.ModularJumpGatesMod.JumpGateController.GetWorkingGateDrives _(`Func<IEnumerable<IMyUpgradeModule>>` - get)_
 * Gets all working drives attached to this block's attached jump gate
 
-### IOTA.ModularJumpGatesMod.JumpGateController.GetGateJumpSpaceEntities _(`Action<Dictionary<IMyEntity, float>, bool>` - get)_
+### IOTA.ModularJumpGatesMod.JumpGateController.GetGateJumpSpaceEntities _(`Func<bool, IEnumerable<KeyValuePair<IMyEntity, float>>>` - get)_
 * Gets all entities within the attached jump gate's jump space
-* Entries in the dictionary map an entity with the entities physical mass
-* If the second parameter `use_controller_filter` is true, entities will be filtered based on the jump gate controller's [entity filter settings](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Jump-Gate-Controller-Terminal-Options#entity-filter-controls)
-* Parameters: `entities`, `use_controller_filter`
+* Resulting key-value pairs are an entity and the entity's physical mass
+* If the first parameter `use_controller_filter` is true, entities will be filtered based on the jump gate controller's [entity filter settings](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Jump-Gate-Controller-Terminal-Options#entity-filter-controls)
+* Parameters: `use_controller_filter`
 
 ### IOTA.ModularJumpGatesMod.JumpGateController.GateEntityValidForJump _(`Func<IMyEntity, bool>` - get)_
 * Returns whether the specified entity can be jumped by this gate
