@@ -15,6 +15,10 @@ call `MyAPISession.Init(IMyModContext)`
 This will connect to this mod and return a wrapper for this mod's session component.
 The wrapper may be accessed through the static `MyAPISession.Instance` property
 
+The mod API does have a version system. Should the API version your using be incompatible, the session instance will remain null.
+The result of `MyAPISession.Init(IMyModContext)` is a single boolean indicating whether your mod successfully connected to the Mod API.
+Should this value be false, attemtping to use the Mod API will fail.
+
 ## Mod API Updates
 The Mod API has a system in-place to validate the used version of the API matches or is supported by this mod.
 
