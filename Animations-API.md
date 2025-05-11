@@ -1,0 +1,23 @@
+This mod has a animations API for defining and adding custom jump gate animations
+***
+**The current Animation API Version is `1.0`**
+***
+# Installing the Animation API
+The mod API can be found here: "https://github.com/Geocube101/Iota-Modular-Jump-Gates/tree/8b37afba497987bfe09c5a11b3014bcfa13f33d9/Iota%20Modular%20Jump%20Gates/API/AnimationAPI"
+
+This contains all the wrapper code and classes to access the API. Simply copy the entire folder into your mod or project folder.
+
+# Using the Mod API
+## The Animation API Session
+The animation API's session holds some information about the animation API version but for the most part holds very little functionality
+
+Animations can be added through it and that's about it.
+
+To see your animations in game make sure your animations were loaded and that `MyAnimationAPISession.Init(IMyModContext)` was called (preferrably in your session's `BeforeStart` method)
+
+## Animation API Updates
+Like the mod API, the Animation API has a system in-place to validate whether the used version of the API matches or is supported by this mod.
+
+Check the log for information on whether the animation API in your mod needs to be updated along with whether your mod has successfully connected to the API.
+
+## Extra Notes
