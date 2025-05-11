@@ -13,7 +13,7 @@ The animation API's session holds some information about the animation API versi
 
 Animations can be added through it and that's about it.
 
-To see your animations in game make sure your animations were loaded and that `MyAnimationAPISession.Init(IMyModContext)` was called (preferrably in your session's `BeforeStart` method)
+Unless its guaranteed your mod will load after mine, the best bet for properly initializing the animation API is calling `MyAnimationAPISession.Init(IMyModContext)` within your session's `BeforeStart` method. This allows time for my mod to begin listening for API connections.
 
 ## Animation API Updates
 Like the mod API, the Animation API has a system in-place to validate whether the used version of the API matches or is supported by this mod.
