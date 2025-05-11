@@ -7,7 +7,7 @@ The mod API can be found here: "https://github.com/Geocube101/Iota-Modular-Jump-
 
 This contains all the wrapper code and classes to access the API. Simply copy the entire folder into your mod or project folder.
 
-# Using the Mod API
+# Using the Animation API
 ## The Animation API Session
 The animation API's session holds some information about the animation API version but for the most part holds very little functionality
 
