@@ -21,3 +21,5 @@ Like the mod API, the Animation API has a system in-place to validate whether th
 Check the log for information on whether the animation API in your mod needs to be updated along with whether your mod has successfully connected to the API.
 
 ## Extra Notes
+All classes and properties are commented to make their purpose easier to understand.
+For examples of animations, see the [Animations Folder](https://github.com/Geocube101/Iota-Modular-Jump-Gates/tree/master/Iota%20Modular%20Jump%20Gates/Animations)
