@@ -11,6 +11,7 @@ Antennas can only control jump gates remotely if in range.
 ### "Jump Gate Name"
 This option specifies the name of the attached jump gate.
 Names do not have to be unique and while they can be left blank, its better to name gates for organization purposes later.
+This option only affects jump gates this antenna is attached to. To rename a jump gate connected remotely, use the jump gate controller.
 
 ### "Allowed Controller Settings"
 These options specify what jump gate parameters a remotely connected controller can control.
