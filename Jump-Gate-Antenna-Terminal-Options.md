@@ -14,4 +14,5 @@ Names do not have to be unique and while they can be left blank, its better to n
 
 ### "Allowed Controller Settings"
 These options specify what jump gate parameters a remotely connected controller can control.
+
 Example: If "Allow Destination Change" is false, any controller remotely connecting to this gate won't be able to change the gate's destination
