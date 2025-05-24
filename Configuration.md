@@ -62,8 +62,19 @@ _Default:_ 10 Large, 2 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,INF)
 
-## DriveInputWattageMW
-The base power draw of drives in megawatts.
+## DriveIdleInputWattageMW
+The base power draw of drives in megawatts when idle.
+
+This is the value used when this drive is not part of a jump gate or this drive's jump gate is not outbound.
+
+_Default:_ 100 Large, 25 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ (0,INF)
+
+## DriveActiveInputWattageMW
+The base power draw of drives in megawatts when active.
+
+This is the value used when this drive's jump gate is outbound.
 
 _Default:_ 100 Large, 25 Small<br />
 _Can Be NaN/INF:_ False/False<br />
