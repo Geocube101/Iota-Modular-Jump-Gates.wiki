@@ -17,3 +17,12 @@ This option only affects jump gates this antenna is attached to. To rename a jum
 These options specify what jump gate parameters a remotely connected controller can control.
 
 Example: If "Allow Destination Change" is false, any controller remotely connecting to this gate won't be able to change the gate's destination
+
+### "Controller Settings Channel"
+This specifies which channel's controller settings to modify. All terminal controls and options below this correspond with the controller settings.
+
+See [Controller Terminal Settings](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Jump-Gate-Controller-Terminal-Options) for a description on what each setting does.
+
+The antenna settings set the base values for it's jump gate on the specified channel. Once a controller connects, any setting not allowed by this antenna will be replaced using the setting specified in this antenna.
+
+For example, if you change this antenna's "Jump Space Radius" option to 100 meters and disabled the ability for remote controllers to affect the jump space, any controller connecting will use the 100 meter value as it's default.
