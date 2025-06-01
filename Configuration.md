@@ -189,7 +189,7 @@ _Range:_ NA
 ## ChargingDriveEffectorForceN 
 The force (in Newtons) applied to every drive in a jump gate away from the jump node when the gate is charging.
 
-_Default:_ 10000 Large, 5000 Small<br />
+_Default:_ 1000 Large, 250 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ (-INF,INF)
 
