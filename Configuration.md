@@ -67,7 +67,7 @@ The base power draw of drives in megawatts when idle.
 
 This is the value used when this drive is not part of a jump gate or this drive's jump gate is not outbound.
 
-_Default:_ 100 Large, 25 Small<br />
+_Default:_ 50 Large, 15 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ (0,INF)
 
@@ -76,7 +76,7 @@ The base power draw of drives in megawatts when active.
 
 This is the value used when this drive's jump gate is outbound.
 
-_Default:_ 100 Large, 25 Small<br />
+_Default:_ 75 Large, 45 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ (0,INF)
 
