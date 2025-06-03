@@ -5,9 +5,9 @@ This mod has a modding API for accessing the various jump gate functions and var
 ***
 
 # Installing the Mod API
-The mod API can be found here: "https://github.com/Geocube101/Iota-Modular-Jump-Gates/tree/8b37afba497987bfe09c5a11b3014bcfa13f33d9/Iota%20Modular%20Jump%20Gates/API/ModAPI"
+The mod API can be found here: "https://github.com/Geocube101/Iota-Modular-Jump-Gates/tree/ed3eff005e5f01693b977b932e3a2de1ffc8f3aa/Iota%20Modular%20Jump%20Gates/API"
 
-This contains all the wrapper code and classes to access the API. Simply copy the entire folder into your mod
+This contains all the wrapper code and classes to access the API. Simply copy the entire "ModAPI" folder into your mod
 or project folder.
 
 # Using the Mod API
