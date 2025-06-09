@@ -56,6 +56,13 @@ This specifies the radius of the jump space in meters. The jump space is automat
 ### "Jump Space Depth Percent:"
 This controls the height of the jump space ellipsoid relative to its with. 100% would be a perfect circle and 50% would be halfway between a sphere and a flat disc.
 
+### "Jump Space Fit Type:"
+This controls how the jump space radius will be calculated.
+For less uniform shapes or longer shapes, try "Outer" to cover more of the gate's frame.
+* Inner - This sets the radius to be the distance between the jump space center and the closest drive
+* Outer - This sets the radius to be the distance between the jump space center and the farthest drive
+* Average - This sets the radius to be the average distance between the jump space center and all drives
+
 ### "Effect Color Shift"
 This adds the selected color on top of the selected animation's color when playing. Set to white to show the default animation's colors
 
