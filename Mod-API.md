@@ -21,7 +21,7 @@ The wrapper may be accessed through the static `MyModAPISession.Instance` proper
 
 The mod API does have a version system. Should the API version your using be incompatible, the session instance will remain null.
 The result of `MyModAPISession.Init(IMyModContext)` is a single boolean indicating whether your mod successfully connected to the Mod API.
-Should this value be false, attemtping to use the Mod API will fail.
+Should this value be false, attempting to use the Mod API will fail.
 
 Unless its guaranteed your mod will load after mine, the best bet for properly initializing the mod API is calling `MyModAPISession.Init(IMyModContext)` within your session's `BeforeStart` method. This allows time for my mod to begin listening for API connections.
 
