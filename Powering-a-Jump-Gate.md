@@ -24,7 +24,7 @@ A listing of all variables are given below:
 * `P_kw` - The total required power for the specified jump (in kilowatts)
 * `D_m` - The [minimum allowed jump distance](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#minimumjumpdistance) as specified in your config file
 * `C_d` - The drive count. This is the number of drives that make up your gate
-* `D` - Same as `D_i`
+* `D` - The distance between the gate and the gate's endpoint (in meters)
 * `P_q` - The [gate power falloff factor](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#gatepowerfallofffactor) as specified in your config file
 * `P_e` - The [gate power factor exponent](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#gatepowerfactorexponent) as specified in your config file
 * `P_kpk` - The [gate kilowatt per kilogram](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#gatekilowattperkilogram) as specified in your config file
