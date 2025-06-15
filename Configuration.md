@@ -120,7 +120,7 @@ For calculating maximum distance given gate size: `DISTANCE = ((JUMP_GATE_SIZE ^
 For calculating gate size given maximum distance: `JUMP_GATE_SIZE = CEIL(((DISTANCE - MINIMUM_JUMP_DISTANCE) / 1000) ^ (1 / GATE_SCALE_EXPONENT))`
 
 ## MaxJumpGate50Distance 
-The maximum jump gate reachable distance (in kilometers) for a 50 drive jump gate<br />
+The maximum jump gate reachable distance (in meters) for a 50 drive jump gate<br />
 This is used as a baseline for calculating all other jump gates' values<br />
 This value is the "Max Reasonable Distance" for a jump gate with 50 drives.<br />
 A gate's reasonable distance is the maximum distance a jump gate can jump such that it's power factor doesn't exceed 1
