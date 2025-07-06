@@ -51,13 +51,13 @@ The time (in seconds) after the auto-activation conditions are met to activate t
 
 # Extra Jump Gate Controls
 ### "Jump Space Radius:"
-This specifies the radius of the jump space in meters. The jump space is automatically capped to be no further than the closest drive to the jump space c center.
+This specifies the radius of the jump space in meters. The jump space is automatically capped to be no further than the closest drive to the jump space center.
 
 ### "Jump Space Depth Percent:"
-This controls the height of the jump space ellipsoid relative to its with. 100% would be a perfect circle and 50% would be halfway between a sphere and a flat disc.
+This controls the height of the jump space ellipsoid relative to its with. 100% would be a perfect sphere and 50% would be halfway between a sphere and a flat disc.
 
 ### "Jump Space Fit Type:"
-This controls how the jump space radius will be calculated.
+This controls how the maximum allowed jump space radius will be calculated.
 For less uniform shapes or longer shapes, try "Outer" to cover more of the gate's frame.
 * Inner - This sets the radius to be the distance between the jump space center and the closest drive
 * Outer - This sets the radius to be the distance between the jump space center and the farthest drive
