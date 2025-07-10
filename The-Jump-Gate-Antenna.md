@@ -1,3 +1,5 @@
+![A Jump Gate Remote Antenna](https://github.com/Geocube101/Image-Database/blob/98210cfdef4f4b34194745d6351207cff9f65dd2/SpaceEngineers/IMJG/2025-07-10-17-54-33-661.png)
+
 # Standard Antenna Controls
 
 ### "Channel 0 Active Jump Gate", "Channel 1 Active Jump Gate", "Channel 2 Active Jump Gate"
