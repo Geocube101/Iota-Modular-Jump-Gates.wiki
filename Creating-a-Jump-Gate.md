@@ -6,6 +6,8 @@ on a jump gate controller.
 ![Creating a jump gate](https://github.com/Geocube101/Image-Database/blob/ce98b53e079ce9a541497f98c9b2bd6593bd2f37/SpaceEngineers/IMJG/2025-02-25%2012-41-00.gif)
 
 Any number of drives can be merged into a single jump gate, and any construct can have any number of gates. The number of jump gates per construct can be limited via the configuration file.
+
+A standard gate must have all drives on the same construct. A construct is any collection of grids joined by hinges, rotors, pistons, or remote links.
 ## Jump Drive Colors
 ***
 Jump drives display their status via their emissives. On large grid drives, these are the colored "balls" on the sides of the drives. On small grid drives, these are the chevrons.
