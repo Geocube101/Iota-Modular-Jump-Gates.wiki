@@ -29,4 +29,4 @@ Whether to display the particle effect used when this link is connected.
 
 ### "Connection Effect Color"
 The color used for the connection effect.<br />
-["Show Connection Effect"](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/#show-connection-effect) must be enabled.
+"Show Connection Effect" must be enabled.
