@@ -1,3 +1,5 @@
+![A Jump Gate Controller](https://github.com/Geocube101/Image-Database/blob/98210cfdef4f4b34194745d6351207cff9f65dd2/SpaceEngineers/IMJG/2025-07-10-17-51-34-404.png)
+
 # Standard Controller Setup Controls
 ### "Active Jump Gate"
 This is a list showing which gates on the construct are available and which gate is currently controlled by this controller.
