@@ -1,3 +1,5 @@
+![A Jump Gate Capacitor](https://github.com/Geocube101/Image-Database/blob/98210cfdef4f4b34194745d6351207cff9f65dd2/SpaceEngineers/IMJG/2025-07-10-17-53-42-877.png)
+
 # Standard Capacitor Controls
 ### "Recharge / Discharge"
 This controls whether the capacitor is recharging from grid or discharging to grid.<br />
