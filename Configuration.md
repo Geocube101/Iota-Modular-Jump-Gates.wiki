@@ -174,7 +174,7 @@ _Range:_ [0,INF)
 The maximum distance (in kilometers) per unit of gravity 'g' an endpoint will be offset by if untethered<br />
 Example: Jumping to 5g gravity with this value at 1 will offset the destination 5 kilometers toward the gravity source if untethered
 
-_Default:_ 5 Large, 10 Small<br />
+_Default:_ 0.5 Large, 0.825 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ (-INF,INF)
 
