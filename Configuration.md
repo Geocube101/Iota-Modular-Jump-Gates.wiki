@@ -1,6 +1,6 @@
 The configuration file can be found in the world's local storage folder.
 This page covers each of the options and what they do.
-Most of the block specific options have an entry for both large and small grid variants. Those will be excluded here for simplicity
+Most of the block specific options have an entry for both large and small grid variants. Those will be merged here for simplicity
 
 # Capacitor Configuration
 ***
