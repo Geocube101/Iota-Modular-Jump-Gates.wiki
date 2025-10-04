@@ -20,3 +20,8 @@ force felt from dozens of kilometers away!
 
 *An explosion as seen from a Nearby Asteroid: https://youtu.be/at9bMmjVJbg*<br />
 [![Jump Gate Ground Explosion](https://img.youtube.com/vi/at9bMmjVJbg/0.jpg)](https://youtu.be/at9bMmjVJbg)
+
+Gates only run the risk of exploding when the gate is active (i.e. actively charging for a jump).<br />
+If the number of disabled drives reaches the percentage specified in the config, the gate will spontaneously<br />
+explode. If there are already too many disabled drives before a jump is initiated, the gate will prevent<br />
+the jump, citing damage to the structure.
