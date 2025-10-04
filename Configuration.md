@@ -209,6 +209,37 @@ _Default:_ false<br />
 _Can Be NaN/INF:_ NA<br />
 _Range:_ NA
 
+## EnableGateExplosions
+Whether gates can explode<br />
+Must be enabled to show detonation terminal controls
+
+_Default_: false<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
+
+## GateExplosionDamageMultiplier
+A modifier for gate explosions<br />
+Damage and range are multiplied by this value
+
+_Default_: 1 Large, 1 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF)
+
+## GateExplosionDamagePercent
+The percentage of gate drives that must be disabled before the gate detonates
+
+_Default_: 0.75 Large, 0.75 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,1]
+
+## GateRandomDisplacementRadius
+The radius (in meters) in which a large grid jump gate can randomly displace its jumped entities when untethered<br />
+Unlike "GateRandomOffsetPerKilometer", this value is not distance dependent
+
+_Default_: 0 Large, 0 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF)
+
 # Construct Configuration
 ***
 ## RequireGridCommLink
