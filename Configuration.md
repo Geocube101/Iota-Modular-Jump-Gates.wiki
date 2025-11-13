@@ -240,6 +240,14 @@ _Default_: 0 Large, 0 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,INF)
 
+## MinimumControlOwnerFactionRatio
+The minimum percentage of a jump gate's drives that must be owned by the controller owner's faction to allow binding<br />
+If the owner of a controller or jump gate owns less than this percent of jump gate drives for a jump gate, that jump gate cannot be connected to
+
+_Default_: 0.25<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,1]
+
 # Construct Configuration
 ***
 ## RequireGridCommLink
@@ -326,5 +334,13 @@ _Range:_ [0,255]
 If true, allows jump gates to pull power directly from the reactor if instantaneous power is insufficient.
 
 _Default:_ true<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
+
+## ShowHiddenGPSMarkers
+If true, hidden/disabled GPS markers will be shown as a destination on the jump gate controller/antenna.<br />
+This will default to true if Real Solar Systems mod is enabled.
+
+_Default:_ false<br />
 _Can Be NaN/INF:_ NA<br />
 _Range:_ NA
