@@ -80,3 +80,27 @@ If target is "nearest" - Forces the closest construct within 1500 meters to rebu
 
 *Requires Admin: true*<br />
 *Synax: `/imjg construct rebuildgates [all|nearest]`*
+
+# "logfile"
+Command namespace holding various log-file related subcommands.<br />
+
+*Requires Admin: false*<br />
+*Synax: `/imjg logfile <subcommand>`*
+
+## "logfile > count"
+Shows the current number of mod-specific log files on the client or server.<br />
+Querying the server count requires admin access.<br />
+The last argument specifies whether to query server (true) or client (false). These are the same on singleplayer.<br />
+
+*Requires Admin: false*<br />
+*Synax: `/imjg logfile count [true|false]`*
+
+## "logfile > delete"
+Deletes any number of mod-specific log files off of the client or server.<br />
+Deleting server files requires admin access.<br />
+The second argument specifies whether to target server (true) or client (false). These are the same on singleplayer.<br />
+The last argument specifies the number of log files to keep, sorted by most recent.<br />
+If the last argument is not specified, it will default to `MaxStoredModSpecificLogFiles`
+
+*Requires Admin: false*<br />
+*Synax: `/imjg logfile delete [true|false] [keep_count]`*
