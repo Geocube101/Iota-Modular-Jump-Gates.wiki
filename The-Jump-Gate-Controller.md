@@ -32,6 +32,10 @@ Each jump gate can have only one controller attached and each controller can onl
 This option specifies the name of the attached jump gate.<br />
 Names do not have to be unique and while they can be left blank, its better to name gates for organization purposes later.
 
+### "Terminal Section"
+This option controls which terminal controls are currently displayed.<br />
+Each option shows a different set of jump gate controls.
+
 # Standard Gate Controls
 ### "Destination Waypoints"
 This is a list of all destinations this gate can currently jump to.<br />
