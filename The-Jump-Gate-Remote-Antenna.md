@@ -1,5 +1,22 @@
 ![A Jump Gate Remote Antenna](https://github.com/Geocube101/Image-Database/blob/98210cfdef4f4b34194745d6351207cff9f65dd2/SpaceEngineers/IMJG/2025-07-10-17-54-33-661.png)
 
+# Setup
+Jump gate antennas allow external grids to control a jump gate. This is suitable for public gates where an operator cannot be present at all times.<br />
+Each antenna has three channels allowing remote control of three separate jump gates.<br />
+*The antenna only allows for remote connections. Ships trying to connect remotely to a gate still need a jump gate controller*
+
+### Jump Gate
+Setup requires at least two antennas, one on the jump gate's grid, and another on the ship requesting remote control.<br />
+Inside the jump gate antenna's control panel, select the channel and jump gate.<br />
+The remaining options are similar to the jump gate controller and act as default values.<br />
+The antenna also has a section that controls what values a remote controller can change.<br />
+*Jump gates do not need both an antenna and a controller as only one will be allowed to control the gate*
+
+### Remote Grid
+The remote grid must have an antenna to connect to a remote gate and a jump gate controller to control it.<br />
+Inside the ship's controller, select the remote antenna and channel from the dropdown under "Jump Gates".<br />
+If an antenna on that channel is connected to a valid jump gate, you will be able to control it as normal.
+
 # Standard Antenna Controls
 
 ### "Channel 0 Active Jump Gate", "Channel 1 Active Jump Gate", "Channel 2 Active Jump Gate"
