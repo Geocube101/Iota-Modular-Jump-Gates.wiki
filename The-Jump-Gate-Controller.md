@@ -1,5 +1,28 @@
 ![A Jump Gate Controller](https://github.com/Geocube101/Image-Database/blob/98210cfdef4f4b34194745d6351207cff9f65dd2/SpaceEngineers/IMJG/2025-07-10-17-51-34-404.png)
 
+# Setup
+Jump gate controllers are the primary method to control a jump gate.<br />
+Controllers must be on the same grid as a jump gate, unless connecting through a remote antenna.<br />
+Each controller can control exactly one gate and each gate can be controlled by one controller (or antenna).<br />
+Only jump gates not controlled by another controller or antenna can be selected for control.<br />
+Once a gate is selected, the projection of the gate should appear above the controller.<br />
+
+# Holo-Display
+### Messages
+* "Jump Gate Offline": This message displays when a gate is connected but the gate's drives are powered off or disabled
+* "No Antenna Connection": This message displays when a controller is connected to an antenna, but the antenna has no connection to a remote jump gate
+* "No Jump Gate Connected": This message displays when a valid jump gate was not selected in the controller terminal
+
+### Jump-Gate Display
+Upon connection, the controller will display a 3D wireframe image of the connected jump gate.<br />
+The ellipsoid displays the gate's jump space, where objects need to be placed for the gate to jump them.<br />
+Around the ellipsoid are a series of boxes indicating the individual jump gate drives. The color of those boxes indicate the following:
+* Cyan: Drive is normal
+* Red: Drive is disabled
+* Orange: Drive is not owned
+
+*If the number of drives owned by the owner of the controller is less than 25% (configurable) of the gate's drive count, the controller cannot control the attached jump gate*
+
 # Standard Controller Setup Controls
 ### "Active Jump Gate"
 This is a list showing which gates on the construct are available and which gate is currently controlled by this controller.<br />
