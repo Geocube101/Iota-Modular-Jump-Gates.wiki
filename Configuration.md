@@ -344,3 +344,10 @@ This will default to true if Real Solar Systems mod is enabled.
 _Default:_ false<br />
 _Can Be NaN/INF:_ NA<br />
 _Range:_ NA
+
+## MaxStoredModSpecificLogFiles
+The maximum number of mod-specific log files stored before the mod automatically deletes extras.<br />
+
+_Default:_ 25<br />
+_Can Be NaN/INF:_ False<br />
+_Range:_ [0,4294967295]
