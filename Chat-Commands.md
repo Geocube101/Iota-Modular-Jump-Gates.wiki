@@ -100,7 +100,7 @@ Deletes any number of mod-specific log files off of the client or server.<br />
 Deleting server files requires admin access.<br />
 The second argument specifies whether to target server (true) or client (false). These are the same on singleplayer.<br />
 The last argument specifies the number of log files to keep, sorted by most recent.<br />
-If the last argument is not specified, it will default to `MaxStoredModSpecificLogFiles`
+If the last argument is not specified, it will default to [MaxStoredModSpecificLogFiles](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#maxstoredmodspecificlogfiles)
 
 *Requires Admin: false*<br />
 *Synax: `/imjg logfile delete [true|false] [keep_count]`*
