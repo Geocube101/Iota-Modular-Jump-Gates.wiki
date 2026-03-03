@@ -27,6 +27,7 @@ As a result, jumping near planets can bend the path depending on the gravity.
 _This setting can be changed. See [GateKilometerOffsetPerUnitG](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#gatekilometeroffsetperunitg) in the config_
 
 ## Wormholes
+![Jump Gate Wormhole](https://github.com/Geocube101/Image-Database/blob/6a98de890d973bf02398e9f0439a2ddf47dc6889/SpaceEngineers/IMJG/2026-03-02-22-54-51-368.png)
 Gates can be modified to create a wormhole instead of a single instant jump.<br />
 Once active, ships and other entities can pass through from one end to another as long as the connection is maintained.<br />
 To close the connection, the jump can be cancelled normally.<br />
