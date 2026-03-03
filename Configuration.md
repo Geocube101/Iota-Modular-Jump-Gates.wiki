@@ -125,7 +125,7 @@ This is used as a baseline for calculating all other jump gates' values<br />
 This value is the "Max Reasonable Distance" for a jump gate with 50 drives.<br />
 A gate's reasonable distance is the maximum distance a jump gate can jump such that it's power factor doesn't exceed 1
 
-_Default:_ 100,000,000 Large, 20,000,000 Small<br />
+_Default:_ 1,000,000,000 Large, 50,000,000 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,INF)
 
@@ -158,7 +158,7 @@ _Range:_ (-INF,INF)
 ## GateKilowattPerKilogram
 The power (in kilowatts) required gate to jump one kilogram of mass
 
-_Default:_ 0.1 Large, 0.25 Small<br />
+_Default:_ 0.025 Large, 0.075 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,INF)
 
@@ -166,7 +166,7 @@ _Range:_ [0,INF)
 The maximum distance (in kilometers) per kilometer of travel an endpoint can be offset by if untethered<br />
 Example: Jumping 100 kilometers with this value at 0.01 means a random offset of 1 kilometer from the endpoint
 
-_Default:_ 0.01 Large, 0.05 Small<br />
+_Default:_ 0.001 Large, 0.005 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,INF)
 
@@ -247,6 +247,27 @@ If the owner of a controller or jump gate owns less than this percent of jump ga
 _Default_: 0.25<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,1]
+
+## GateWormholePowerMultiplier
+The power multiplier a large grid jump gate applies when opening a sustained wormhole
+
+_Default:_ 1.5 Large, 2 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF)
+
+## AllowGateWormholeActivation
+Whether to allow jump gates to be activated as wormholes for sustained jumps
+
+_Default_: true<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
+
+## MaxGateWormholeDurationSeconds
+The maximum amount of time a large grid jump gate can remain open as a wormhole for sustained jumps, in seconds
+
+_Default:_ 2280 Large, 2280 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF]
 
 # Construct Configuration
 ***
@@ -351,3 +372,10 @@ The maximum number of mod-specific log files stored before the mod automatically
 _Default:_ 25<br />
 _Can Be NaN/INF:_ False<br />
 _Range:_ [0,4294967295]
+
+## AllowAdminWormholeDurationBypass
+Whether to allow admins to bypass the wormhole maximum duration
+
+_Default:_ true<br />
+_Can Be NaN/INF:_ NA<br />
+_Range:_ NA
