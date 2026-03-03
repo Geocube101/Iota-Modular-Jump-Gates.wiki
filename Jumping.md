@@ -25,3 +25,17 @@ The path between the gate and its destination is broken up into segments a kilom
 As a result, jumping near planets can bend the path depending on the gravity.
 
 _This setting can be changed. See [GateKilometerOffsetPerUnitG](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#gatekilometeroffsetperunitg) in the config_
+
+## Wormholes
+Gates can be modified to create a wormhole instead of a single instant jump.<br />
+Once active, ships and other entities can pass through from one end to another as long as the connection is maintained.<br />
+To close the connection, the jump can be cancelled normally.<br />
+By default, wormholes can stay open for at most 38 minutes. *See []() to change this limit*<br />
+Server admins can bypass this limit by enabling `Bypass Wormhole Timelimit` in the jump gate controller or remote antenna.<br />
+
+To prevent unwanted wormholes, the target gate must also be configured to use wormholes.<br />
+If the target gate is not properly configured, the connection will fail.<br />
+
+To switch a gate to use wormholes, enable the setting `Enable Wormhole Activation` in the jump gate controller or remote antenna.
+
+*Wormholes can only be created between two gates.*<br />
