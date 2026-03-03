@@ -30,7 +30,7 @@ _This setting can be changed. See [GateKilometerOffsetPerUnitG](https://github.c
 Gates can be modified to create a wormhole instead of a single instant jump.<br />
 Once active, ships and other entities can pass through from one end to another as long as the connection is maintained.<br />
 To close the connection, the jump can be cancelled normally.<br />
-By default, wormholes can stay open for at most 38 minutes. *See []() to change this limit*<br />
+By default, wormholes can stay open for at most 38 minutes. *See [MaxGateWormholeDurationSeconds](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Configuration#maxgatewormholedurationseconds) to change this limit*<br />
 Server admins can bypass this limit by enabling `Bypass Wormhole Timelimit` in the jump gate controller or remote antenna.<br />
 
 To prevent unwanted wormholes, the target gate must also be configured to use wormholes.<br />
