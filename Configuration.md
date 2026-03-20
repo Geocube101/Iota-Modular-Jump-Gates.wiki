@@ -32,6 +32,30 @@ _Default:_ 0.75 Large, 0.5 Small<br />
 _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,1]
 
+## CapacitorRateCapacityCoefficent
+The value 'a' in the capacitor charge rate equation 'R=r*(1-a*x^b))' where:<br />
+* R is the final charge rate<br />
+* r = MaxCapacitorChargeRateMW<br />
+* a = CapacitorRateCapacityCoefficent<br />
+* b = CapacitorRateCapacityExponent<br />
+* x = The current charge percentage
+
+_Default:_ 1 Large, 1 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF)
+
+## CapacitorRateCapacityExponent
+The value 'b' in the capacitor charge rate equation 'R=r*(1-a*x^b))' where:<br />
+* R is the final charge rate<br />
+* r = MaxCapacitorChargeRateMW<br />
+* a = CapacitorRateCapacityCoefficent<br />
+* b = CapacitorRateCapacityExponent<br />
+* x = The current charge percentage
+
+_Default:_ 1 Large, 1 Small<br />
+_Can Be NaN/INF:_ False/False<br />
+_Range:_ [0,INF)
+
 # Drive Configuration
 ***
 ## DriveRaycastDistance
