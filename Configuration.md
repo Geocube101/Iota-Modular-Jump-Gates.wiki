@@ -1,6 +1,13 @@
-The configuration file can be found in the world's local storage folder.
-This page covers each of the options and what they do.
-Most of the block specific options have an entry for both large and small grid variants. Those will be merged here for simplicity
+This mod has two configuration files:
+
+- A local world configuration to apply to each world
+- A global configuration to apply to all worlds
+
+The local configuration file can be found in the world's local storage folder - (`LocalModConfigurationV1.xml`)<br />
+The global configuration file can be found in the mod's storage folder - (`3313236685.sbm_IotaModularJumpGatesLogic/GlobalModConfigurationV1.xml`)<br />
+Any values supplied in the global configuration will override their respective local configuration values.<br />
+This page covers each of the options and what they do.<br />
+Most of the block specific options have an entry for both large and small grid variants. Those will be merged here for simplicity.
 
 # Capacitor Configuration
 ***
@@ -391,6 +398,7 @@ _Can Be NaN/INF:_ NA<br />
 _Range:_ NA
 
 ## MaxStoredModSpecificLogFiles
+*This value is only visible in the global configuration*<br />
 The maximum number of mod-specific log files stored before the mod automatically deletes extras.<br />
 
 _Default:_ 25<br />
