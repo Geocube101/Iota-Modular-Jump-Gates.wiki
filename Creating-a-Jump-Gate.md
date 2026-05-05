@@ -11,6 +11,27 @@ A standard gate must have all drives on the same construct. A construct is any c
 
 *Jump gates do not require sub-grids to function. All drives can be placed on the same grid and still function*
 
+## Activating a Jump Gate
+Once a jump gate is created, it will need a jump gate controller to activate it.
+
+Place a jump gate controller on the grid and open its terminal.
+
+Under the listing for "Active Jump Gate", select the jump gate you intend to control.
+
+Next, select a valid destination waypoint - See [Jumping](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/Jumping) for the various waypoint types.
+
+If you don't have a waypoint, create a GPS test marker no closer than 5Km to test with.
+
+Once a destination is selected, select a jump gate animation from the "Animations" list.
+
+To activate a jump gate:
+* Controller must be connected to the jump gate
+* Controller must have a valid destination selected
+* Controller must have an animation selected
+
+At the bottom of the terminal menu, the "Jump" button should light up, allowing you to activate the jump gate.
+
+
 ## Jump Drive Colors
 ***
 Jump drives display their status via their emissives. On large grid drives, these are the colored "balls" on the sides of the drives. On small grid drives, these are the chevrons.
