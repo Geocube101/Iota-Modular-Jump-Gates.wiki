@@ -12,7 +12,7 @@ A standard gate must have all drives on the same construct. A construct is any c
 *Jump gates do not require sub-grids to function. All drives can be placed on the same grid and still function*
 
 ## Activating a Jump Gate
-Once a jump gate is created, it will need a jump gate controller to activate it.
+Once a jump gate is created, it will need a [jump gate controller](https://github.com/Geocube101/Iota-Modular-Jump-Gates/wiki/The-Jump-Gate-Controller) to activate it.
 
 Place a jump gate controller on the grid and open its terminal.
 
