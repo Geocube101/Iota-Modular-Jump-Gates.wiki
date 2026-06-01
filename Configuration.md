@@ -341,7 +341,7 @@ _Range:_ [0,4294967295]
 ## DebugLogVerbosity 
 Sets the verbosity level of debug information in the log file.
 
-_Default:_ 3<br />
+_Default:_ 5<br />
 _Can Be NaN/INF:_ NA<br />
 _Range:_ [0,5]
 
@@ -378,7 +378,7 @@ _Range:_ NA
 ## ConcurrentGridUpdateThreads 
 The number of concurrent threads to use for construct updates<br />
 
-_Default:_ 3 if server, 1 otherwise<br />
+_Default:_ 8 if server, 3 otherwise<br />
 _Can Be NaN/INF:_ NA<br />
 _Range:_ [0,255]
 
