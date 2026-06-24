@@ -264,7 +264,7 @@ _Can Be NaN/INF:_ False/False<br />
 _Range:_ [0,1]
 
 ## GateRandomDisplacementRadius
-The radius (in meters) in which a large grid jump gate can randomly displace its jumped entities when untethered<br />
+The radius (in meters) in which a jump gate can randomly displace its jumped entities when untethered<br />
 Unlike "GateRandomOffsetPerKilometer", this value is not distance dependent
 
 _Default_: 0 Large, 0 Small<br />
