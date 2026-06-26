@@ -125,6 +125,13 @@ By default, animations will point toward the endpoint.<br />
 To see the normal and allow for proper placement, enable debug mode and look for the purple line drawn from the jump space.<br />
 The three controls "X", "Y", and "Z", control the rotation of the normal vector in degrees.
 
+### "Override Entity Orientation"
+Whether to override jumped entities' final orientation.<br />
+Normally, the gate will automatically orient an entity based on relative rotation to the gate, relative rotations between gates, and local gravity.<br />
+The three controls "Pitch", "Yaw", and "Roll", control the final rotation of any jumped entity in degrees.<br />
+If "Bypass Default Orientation" is enabled, the gate will skip all automatic orientations (including gravity and relative rotations) and instead apply the specified yaw, pitch, and roll by itself.<br />
+If "Bypass Default Orientation" is disabled, the gate will apply the computed rotations, then apply the specified yaw, pitch, and roll on top of the resulting rotation.
+
 # Debug Controls
 ### "Debug Mode"
 Whether to enable the debug draw. This option is client only.
